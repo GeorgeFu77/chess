@@ -1,5 +1,5 @@
 // Keeps the app working without internet. The page itself always tries the internet first, so updates show up right away.
-const CODE = 'code-20261224011416'; // the build puts its own number here
+const CODE = 'code-20261224012104'; // the build puts its own number here
 const STUFF = 'stuff-1'; // pictures, puzzles and the engine: used from here, refreshed quietly
 
 self.addEventListener('install', (e) => {
