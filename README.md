@@ -1,4 +1,4 @@
-# Chess Trainer
+# Kingaura
 
 Free chess training in your browser: puzzles, bots, openings, endgames, game reviews, and a rank for every skill. No account.
 

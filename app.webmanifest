@@ -1,6 +1,6 @@
 {
-  "name": "Chess Trainer",
-  "short_name": "Chess",
+  "name": "Kingaura",
+  "short_name": "Kingaura",
   "description": "Puzzles, bots, openings, endgames, and a rank for every skill.",
   "start_url": "./",
   "scope": "./",
