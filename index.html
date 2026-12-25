@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#0c0c0e" />
-    <meta name="description" content="Free chess training: puzzles, bots, openings, endgames, strategy, and reviews of your own games. No account, no ads, no paywall." />
+    <meta name="description" content="Free chess training: puzzles at your level, bots, openings, endgames, and a review of every game you play on chess.com. No account, no ads, no paywall." />
+    <link rel="canonical" href="https://georgefu77.github.io/chess/" />
     <meta property="og:title" content="Chess Trainer" />
     <meta property="og:description" content="Your king has no aura. Fix that. Free puzzles, bots, openings, endgames and game reviews." />
     <meta property="og:type" content="website" />
@@ -22,18 +23,36 @@
     <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <link rel="manifest" href="./app.webmanifest" />
-    <title>Chess Trainer</title>
-    <script type="module" crossorigin src="./assets/index-DkGedOap.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CRiwrxiI.css">
+    <title>Chess Trainer: free chess puzzles, bots, openings and game reviews</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Chess Trainer",
+        "url": "https://georgefu77.github.io/chess/",
+        "description": "Free chess training: puzzles at your level, bots, openings, endgames, and a review of every game you play on chess.com or Lichess.",
+        "image": "https://georgefu77.github.io/chess/share.jpg",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-CVofzKp2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cn4k6XJX.css">
   </head>
   <body>
     <header id="top"></header>
     <main id="app" tabindex="-1"></main>
     <footer id="foot">
+      <p>Read: <a href="./openings/">Openings</a>, <a href="./lessons/">lessons</a>, <a href="./endgames/">endgames</a>, <a href="./strategy/">strategy</a>, <a href="./famous-games/">famous games</a></p>
       <p>Free, with no account. Everything you do here is saved in this browser only.</p>
       <p>Moves are checked by <a href="https://github.com/nmrugg/stockfish.js">Stockfish</a>. Puzzles come from <a href="https://database.lichess.org/">Lichess</a>. Not made by or connected to chess.com or Lichess. <a href="#/you/about">Credits</a></p>
     </footer>
     <nav id="tabs" aria-label="Main"></nav>
-    <noscript>Chess Trainer needs JavaScript to run.</noscript>
+    <noscript>
+      <h1>Chess Trainer</h1>
+      <p>Free chess training in your browser: puzzles at your level, bots from beginner to Stockfish, openings with a reason for every move, endgames, strategy, and a review of every game you play on chess.com or Lichess. It needs JavaScript to run, but you can read the <a href="./openings/">openings</a>, <a href="./lessons/">lessons</a>, <a href="./endgames/">endgames</a>, <a href="./strategy/">strategy</a> and <a href="./famous-games/">famous games</a> without it.</p>
+    </noscript>
   </body>
 </html>
