@@ -2,9 +2,9 @@
 
 Free chess training in your browser: puzzles, bots, openings, endgames, game reviews, and a rank for every skill. No account.
 
-**Play: https://georgefu77.github.io/chess/**
+**Play: https://blunderfire.pages.dev/**
 
-Or read first: [openings](https://georgefu77.github.io/chess/openings/), [lessons](https://georgefu77.github.io/chess/lessons/), [endgames](https://georgefu77.github.io/chess/endgames/), [strategy](https://georgefu77.github.io/chess/strategy/), [famous games](https://georgefu77.github.io/chess/famous-games/).
+Or read first: [openings](https://blunderfire.pages.dev/openings/), [lessons](https://blunderfire.pages.dev/lessons/), [endgames](https://blunderfire.pages.dev/endgames/), [strategy](https://blunderfire.pages.dev/strategy/), [famous games](https://blunderfire.pages.dev/famous-games/).
 
 This is the finished site, not the source.
 
