@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c0c0e">
+<script>
+      // Light or dark, before anything is drawn. The rest is in src/ui/theme.js, and the pages for searches get this too.
+      try {
+        const { theme } = JSON.parse(localStorage.getItem('settings')) ?? {};
+        if (theme === 'light' || (theme === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)) {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name="color-scheme"]').content = 'light';
+          document.querySelector('meta[name="theme-color"]').content = '#f4f4f0';
+        }
+      } catch {
+        /* nothing saved, so dark */
+      }
+    </script>
 <title>Weak squares and weak colors in chess | Blunderfire</title>
 <meta name="description" content="A bishop goes, and a whole color goes with it. A bishop only walks on one color. Trade it off, and there's nobody left to guard that color.">
 <link rel="canonical" href="https://blunderfire.pages.dev/lessons/holes/">

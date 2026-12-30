@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c0c0e">
+<script>
+      // Light or dark, before anything is drawn. The rest is in src/ui/theme.js, and the pages for searches get this too.
+      try {
+        const { theme } = JSON.parse(localStorage.getItem('settings')) ?? {};
+        if (theme === 'light' || (theme === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)) {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name="color-scheme"]').content = 'light';
+          document.querySelector('meta[name="theme-color"]').content = '#f4f4f0';
+        }
+      } catch {
+        /* nothing saved, so dark */
+      }
+    </script>
 <title>Nothing here | Blunderfire</title>
 <meta name="description" content="Nothing here.">
 <meta name="robots" content="noindex">
@@ -22,7 +35,7 @@
 </head>
 <body class="guide">
 <header id="top"><a class="logo" href="https://blunderfire.pages.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.2.5h3.6v2.7h2.7v3.3h-2.7v1.7H21l-3.5 8.3h-11L3 8.2h7.2V6.5H7.5V3.2h2.7zM6 18.2h12l2 5.3H4z" fill="currentColor"/></svg><span>Blunder<b>fire</b></span></a><nav aria-label="Main"><a href="https://blunderfire.pages.dev/openings/">Openings</a><a href="https://blunderfire.pages.dev/lessons/">Lessons</a><a href="https://blunderfire.pages.dev/endgames/">Endgames</a><a href="https://blunderfire.pages.dev/strategy/">Strategy</a><a href="https://blunderfire.pages.dev/famous-games/">Famous games</a></nav><a class="btn main" href="https://blunderfire.pages.dev/">Play free</a></header>
-<main><section class="section guide-top"><div class="stack"><p class="crumbs"><a href="https://blunderfire.pages.dev/">Blunderfire</a></p><h1>This square is empty</h1><p class="lead">There's no page at this address. Plenty of others, though.</p><p class="row"><a class="btn main huge" href="https://blunderfire.pages.dev/#/">Go to the front</a></p><p class="sub">Free, right in your browser. No account.</p></div><img class="guide-art" src="/chess/art/tiles/fallen-white.webp" alt=""></section></main>
+<main><section class="section guide-top"><div class="stack"><p class="crumbs"><a href="https://blunderfire.pages.dev/">Blunderfire</a></p><h1>This square is empty</h1><p class="lead">There's no page at this address. Plenty of others, though.</p><p class="row"><a class="btn main huge" href="https://blunderfire.pages.dev/#/">Go to the front</a></p><p class="sub">Free, right in your browser. No account.</p></div><img class="guide-art" src="https://blunderfire.pages.dev/art/tiles/fallen-white.webp" alt=""><img class="guide-art on-light" src="https://blunderfire.pages.dev/art/tiles/fallen-black.webp" alt="" loading="lazy"></section></main>
 <footer id="foot"><p><a href="https://blunderfire.pages.dev/openings/">Openings</a> · <a href="https://blunderfire.pages.dev/lessons/">Lessons</a> · <a href="https://blunderfire.pages.dev/endgames/">Endgames</a> · <a href="https://blunderfire.pages.dev/strategy/">Strategy</a> · <a href="https://blunderfire.pages.dev/famous-games/">Famous games</a></p><p>Blunderfire is free: puzzles, bots, openings, endgames and reviews of your own games. No account. Not made by or connected to chess.com or Lichess. <a href="https://blunderfire.pages.dev/#/you/about">Credits</a></p></footer>
 </body>
 </html>

@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c0c0e">
+<script>
+      // Light or dark, before anything is drawn. The rest is in src/ui/theme.js, and the pages for searches get this too.
+      try {
+        const { theme } = JSON.parse(localStorage.getItem('settings')) ?? {};
+        if (theme === 'light' || (theme === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)) {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name="color-scheme"]').content = 'light';
+          document.querySelector('meta[name="theme-color"]').content = '#f4f4f0';
+        }
+      } catch {
+        /* nothing saved, so dark */
+      }
+    </script>
 <title>Hanging pieces: take what nobody is guarding | Blunderfire</title>
 <meta name="description" content="Take what nobody is guarding. Most games between friends aren't won by a clever plan. They're won because somebody left a piece sitting there for free.">
 <link rel="canonical" href="https://blunderfire.pages.dev/lessons/free-pieces/">

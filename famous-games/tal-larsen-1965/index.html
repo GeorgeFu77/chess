@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c0c0e">
+<script>
+      // Light or dark, before anything is drawn. The rest is in src/ui/theme.js, and the pages for searches get this too.
+      try {
+        const { theme } = JSON.parse(localStorage.getItem('settings')) ?? {};
+        if (theme === 'light' || (theme === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)) {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name="color-scheme"]').content = 'light';
+          document.querySelector('meta[name="theme-color"]').content = '#f4f4f0';
+        }
+      } catch {
+        /* nothing saved, so dark */
+      }
+    </script>
 <title>Mikhail Tal vs Bent Larsen, 1965, move by move | Blunderfire</title>
 <meta name="description" content="Mikhail Tal vs Bent Larsen, 1965. A knight for nothing but open lines. What the winner was thinking, move by move. With a board to find the moves yourself.">
 <link rel="canonical" href="https://blunderfire.pages.dev/famous-games/tal-larsen-1965/">

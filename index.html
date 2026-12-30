@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#0c0c0e" />
+    <script>
+      // Light or dark, before anything is drawn. The rest is in src/ui/theme.js, and the pages for searches get this too.
+      try {
+        const { theme } = JSON.parse(localStorage.getItem('settings')) ?? {};
+        if (theme === 'light' || (theme === 'auto' && matchMedia('(prefers-color-scheme: light)').matches)) {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name="color-scheme"]').content = 'light';
+          document.querySelector('meta[name="theme-color"]').content = '#f4f4f0';
+        }
+      } catch {
+        /* nothing saved, so dark */
+      }
+    </script>
     <meta name="description" content="Free chess training: puzzles at your level, bots, openings, endgames, and a review of every game you play on chess.com. No account, no ads, no paywall." />
     <link rel="canonical" href="https://blunderfire.pages.dev/" />
     <meta name="google-site-verification" content="e_KShq-Lo7h3CqusJLLbVEzYa0uMkDfbtoJMZx6fzCk" />
@@ -41,9 +54,9 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       }
     </script>
-    <script type="module" crossorigin src="./assets/index-DOePJzSS.js"></script>
+    <script type="module" crossorigin src="./assets/index-C8MfSaZO.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DxhycPmi.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-SuUPXPec.css">
   </head>
   <body>
     <header id="top"></header>
