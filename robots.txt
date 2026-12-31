@@ -1,0 +1,5 @@
+# Everybody can read everything here. This is the list of all the pages.
+User-agent: *
+Allow: /
+
+Sitemap: https://blunderfire.pages.dev/sitemap.xml
